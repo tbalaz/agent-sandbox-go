@@ -25,6 +25,16 @@ go run ./cmd/sandbox
 go run ./cmd/sandbox Tomislav
 ```
 
+## Usage
+
+```
+$ go run ./cmd/sandbox
+hello, world
+
+$ go run ./cmd/sandbox Tomislav
+hello, Tomislav
+```
+
 ## Agent loop labels
 
 Issues with the label `agent:ready` are picked up by the agent. State machine:
