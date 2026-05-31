@@ -1,0 +1,7 @@
+/sandbox
+/sandbox.exe
+*.test
+*.out
+coverage.txt
+.vscode/
+.idea/
